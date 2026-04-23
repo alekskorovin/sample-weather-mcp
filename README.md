@@ -24,7 +24,7 @@ Open CoPilot (*Ctrl shift I*) and make a prompt like:
 
 ```
 @get-forecast New York
-``
+```
 
 ```
 @get-alert Seattle
@@ -34,7 +34,7 @@ Open CoPilot (*Ctrl shift I*) and make a prompt like:
 
 `npm run inspect`
 
-Select transport type *STDIO* and connect.
+Select transport type *STDIO* and connect. Use available tools. Input some test data and check the output.
 
 ### Inspector docs
 

@@ -28,7 +28,7 @@ Open CoPilot (*Ctrl shift I*) and make a prompt like:
 
 ```
 @get-alert Seattle
-``
+```
 
 ## Inspect
 
